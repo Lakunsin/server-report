@@ -116,15 +116,15 @@ The following tests were successfully completed:
 
 ### Successful Execution
 
-![Successful Execution](screenshots/Successful-execution.png)
+![Successful Execution](Screenshots/Successful-execution.png)
 
 ### Generated CSV Report
 
-![CSV Report](screenshots/CSV-report.png)
+![CSV Report](Screenshots/CSV-report.png)
 
 ### Missing File Error Handling
 
-![Missing File Test](screenshots/Missing-file-test.png)
+![Missing File Test](Screenshots/Missing-file-test.png)
 
 ## Real-World Applications
 
